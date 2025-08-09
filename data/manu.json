@@ -1,0 +1,27 @@
+[
+  {
+    "idUsuarios": 3,
+    "nome": "Danilo Guloni",
+    "celular": "19 99691-0769"
+  },
+  {
+    "idUsuarios": 6,
+    "nome": "Clarissa Simon",
+    "celular": "48 98821-2281"
+  },
+  {
+    "idUsuarios": 1,
+    "nome": "Clarissa Simon",
+    "celular": "48 8821-2281"
+  },
+  {
+    "idUsuarios": 7,
+    "nome": "Luciano Silveira",
+    "celular": "48 99131-0832"
+  },
+  {
+    "idUsuarios": 9,
+    "nome": "Luciano Silveira",
+    "celular": "48 9131-0832"
+  }
+]
